@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Client Onboarding - INNOVERA</title>
+    <meta name="description" content="Welcome to INNOVERA! Get started quickly with our comprehensive tutorial videos and FAQ section. Learn how to maximize your productivity with our platform.">
+    <meta name="keywords" content="INNOVERA, client onboarding, tutorials, getting started, platform guide">
+    <meta name="author" content="INNOVERA">
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Client Onboarding - INNOVERA">
+    <meta property="og:description" content="Get started with INNOVERA. Watch our tutorial videos and find answers to common questions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:image" content="https://yourwebsite.com/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Client Onboarding - INNOVERA">
+    <meta name="twitter:description" content="Get started with INNOVERA. Watch our tutorial videos and find answers to common questions.">
+    <meta name="twitter:image" content="https://yourwebsite.com/twitter-image.jpg">
+    
+    <!-- Favicon (replace with your actual favicon) -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Storylane Script -->
+    <script async src="https://js.storylane.io/js/v2/storylane.js"></script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #ffffff;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 30px 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #FF6B35;
+            font-size: 1.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+        }
+
+        .language-selector {
+            position: relative;
+        }
+
+        .language-button {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            user-select: none;
+        }
+
+        .language-button:hover {
+            border-color: #FF6B35;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .language-flag {
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .language-arrow {
+            font-size: 0.8rem;
+            color: #666;
+            transition: transform 0.3s ease;
+        }
+
+        .language-arrow.open {
+            transform: rotate(180deg);
+        }
+
+        .language-dropdown {
+            position: absolute;
+            top: calc(100% + 10px);
+            right: 0;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            min-width: 200px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .language-dropdown.open {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .language-option {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 20px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .language-option:last-child {
+            border-bottom: none;
+        }
+
+        .language-option:hover {
+            background: #f8f9fa;
+        }
+
+        .language-option.active {
+            background: #fff5f2;
+            color: #FF6B35;
+            font-weight: 500;
+        }
+
+        .language-option-flag {
+            width: 36px;
+            height: 36px;
+            border-radius: 4px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .language-option-text {
+            flex: 1;
+            font-size: 1rem;
+        }
+
+        .hero {
+            background: #f8f9fa;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 60%;
+            height: 100%;
+            background-image: 
+                linear-gradient(30deg, #e0e5eb 12%, transparent 12.5%, transparent 87%, #e0e5eb 87.5%, #e0e5eb),
+                linear-gradient(150deg, #e0e5eb 12%, transparent 12.5%, transparent 87%, #e0e5eb 87.5%, #e0e5eb),
+                linear-gradient(30deg, #e0e5eb 12%, transparent 12.5%, transparent 87%, #e0e5eb 87.5%, #e0e5eb),
+                linear-gradient(150deg, #e0e5eb 12%, transparent 12.5%, transparent 87%, #e0e5eb 87.5%, #e0e5eb);
+            background-size: 80px 140px;
+            background-position: 0 0, 0 0, 40px 70px, 40px 70px;
+            opacity: 0.3;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #666;
+            max-width: 700px;
+        }
+
+        .hero p .accent {
+            color: #FF6B35;
+            font-weight: 500;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+        }
+
+        .section-label {
+            display: inline-block;
+            color: #FF6B35;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 40px;
+            height: 2px;
+            background: #FF6B35;
+            margin-right: 15px;
+            vertical-align: middle;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 300;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .section-description {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 800px;
+            line-height: 1.8;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .video-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .video-card:hover {
+            border-color: #FF6B35;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .tutorial-button {
+            background-color: #FF6B35;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0px 0px 15px rgba(255, 107, 53, 0.3);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            height: 50px;
+            padding: 0 30px;
+            text-overflow: ellipsis;
+            transform: translateZ(0);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            width: 100%;
+            cursor: pointer;
+            margin-top: auto;
+        }
+
+        .tutorial-button:hover {
+            background-color: #e55a2b;
+            box-shadow: 0px 0px 20px rgba(255, 107, 53, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .video-info {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .video-number {
+            color: #FF6B35;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .video-info h3 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            margin-bottom: 12px;
+            color: #2c3e50;
+        }
+
+        .video-info p {
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .faq-section {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 20px;
+            border: 1px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #FF6B35;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            padding: 25px 30px;
+            font-weight: 400;
+            font-size: 1.15rem;
+            color: #2c3e50;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            color: #FF6B35;
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+            color: #FF6B35;
+            font-weight: 300;
+        }
+
+        .faq-icon.active {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            color: #666;
+            padding: 0 30px;
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 0 30px 25px 30px;
+        }
+
+        footer {
+            background: #1a2332;
+            color: #ffffff;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+            }
+
+            .language-selector {
+                align-self: flex-end;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section {
+                padding: 50px 0;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .faq-question {
+                padding: 20px;
+                font-size: 1rem;
+            }
+
+            .faq-answer {
+                padding: 0 20px;
+            }
+
+            .faq-answer.active {
+                padding: 0 20px 20px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">INNOVERA</div>
+                <div class="language-selector">
+                    <div class="language-button" onclick="toggleLanguageDropdown()">
+                        <span class="language-flag" id="current-flag">EN</span>
+                        <span id="current-language">English</span>
+                        <span class="language-arrow">▼</span>
+                    </div>
+                    <div class="language-dropdown" id="language-dropdown">
+                        <div class="language-option active" onclick="changeLanguage('en')">
+                            <span class="language-option-flag">EN</span>
+                            <span class="language-option-text">English</span>
+                        </div>
+                        <div class="language-option" onclick="changeLanguage('ja')">
+                            <span class="language-option-flag">JP</span>
+                            <span class="language-option-text">日本語</span>
+                        </div>
+                        <div class="language-option" onclick="changeLanguage('ru')">
+                            <span class="language-option-flag">RU</span>
+                            <span class="language-option-text">Русский</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-translate="hero.title">What if...</h1>
+                <p><span data-translate="hero.subtitle">your team had the right tools and capabilities to </span><span class="accent" data-translate="hero.accent">get started quickly?</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label" data-translate="tutorials.label">Getting Started</div>
+                <h2 class="section-title" data-translate="tutorials.title">Interactive Tutorials</h2>
+                <p class="section-description" data-translate="tutorials.description">
+                    Explore our interactive Storylane tutorials to get hands-on experience with the platform. 
+                    Follow along step-by-step or jump to the topics most relevant to your needs.
+                </p>
+            </div>
+            <div class="videos-grid" id="tutorials-container">
+                <!-- Tutorials will be loaded dynamically from data/tutorials.json -->
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="faq-container">
+            <div class="section-header">
+                <div class="section-label" data-translate="faq.label">Support</div>
+                <h2 class="section-title" data-translate="faq.title">Frequently Asked Questions</h2>
+            </div>
+            
+            <div id="faq-container">
+                <!-- FAQs will be loaded dynamically from data/faqs.json -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <!-- TO CUSTOMIZE: Update the year and company name below -->
+            <p data-translate="footer.copyright">&copy; 2024 INNOVERA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Language management
+        let currentLanguage = 'en';
+        let translations = {};
+
+        // Load translations
+        async function loadTranslations() {
+            try {
+                const response = await fetch('data/translations.json');
+                translations = await response.json();
+            } catch (error) {
+                console.error('Error loading translations:', error);
+            }
+        }
+
+        // Initialize language from localStorage
+        function initLanguage() {
+            const savedLanguage = localStorage.getItem('innovera-language');
+            if (savedLanguage) {
+                currentLanguage = savedLanguage;
+                updateLanguageUI(currentLanguage);
+            }
+        }
+
+        // Toggle language dropdown
+        function toggleLanguageDropdown() {
+            const dropdown = document.getElementById('language-dropdown');
+            const arrow = document.querySelector('.language-arrow');
+            dropdown.classList.toggle('open');
+            arrow.classList.toggle('open');
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const selector = document.querySelector('.language-selector');
+            if (selector && !selector.contains(event.target)) {
+                document.getElementById('language-dropdown').classList.remove('open');
+                document.querySelector('.language-arrow').classList.remove('open');
+            }
+        });
+
+        // Change language
+        function changeLanguage(lang) {
+            currentLanguage = lang;
+            localStorage.setItem('innovera-language', lang);
+            updateLanguageUI(lang);
+            toggleLanguageDropdown();
+            
+            // Update all static text
+            updatePageText(lang);
+            
+            // Reload content with new language
+            loadTutorials();
+            loadFAQs();
+        }
+
+        // Update all static text on the page
+        function updatePageText(lang) {
+            if (!translations[lang]) return;
+
+            const elements = document.querySelectorAll('[data-translate]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                const keys = key.split('.');
+                let value = translations[lang];
+                
+                keys.forEach(k => {
+                    value = value[k];
+                });
+                
+                if (value) {
+                    element.textContent = value;
+                }
+            });
+        }
+
+        // Update language UI
+        function updateLanguageUI(lang) {
+            const languages = {
+                'en': { flag: 'EN', name: 'English' },
+                'ja': { flag: 'JP', name: '日本語' },
+                'ru': { flag: 'RU', name: 'Русский' }
+            };
+
+            document.getElementById('current-flag').textContent = languages[lang].flag;
+            document.getElementById('current-language').textContent = languages[lang].name;
+
+            // Update active state in dropdown
+            document.querySelectorAll('.language-option').forEach(option => {
+                option.classList.remove('active');
+            });
+            const activeOption = Array.from(document.querySelectorAll('.language-option')).find(
+                option => option.getAttribute('onclick').includes(`'${lang}'`)
+            );
+            if (activeOption) {
+                activeOption.classList.add('active');
+            }
+        }
+
+        // Load tutorials from JSON file
+        async function loadTutorials() {
+            try {
+                const response = await fetch(`data/tutorials.${currentLanguage}.json`);
+                const tutorials = await response.json();
+                const container = document.getElementById('tutorials-container');
+                container.innerHTML = ''; // Clear existing content
+                
+                const buttonText = translations[currentLanguage]?.tutorials?.buttonText || 'Launch Tutorial';
+                
+                tutorials.forEach(tutorial => {
+                    const tutorialCard = document.createElement('div');
+                    tutorialCard.className = 'video-card';
+                    tutorialCard.innerHTML = `
+                        <div class="video-info">
+                            <div class="video-number">${tutorial.number}</div>
+                            <h3>${tutorial.title}</h3>
+                            <p>${tutorial.description}</p>
+                            <button 
+                                class="tutorial-button"
+                                onclick="Storylane.Play({
+                                    type: 'popup', 
+                                    demo_type: 'image', 
+                                    width: ${tutorial.width}, 
+                                    height: ${tutorial.height}, 
+                                    scale: '0.95', 
+                                    demo_url: '${tutorial.demoUrl}', 
+                                    padding_bottom: '${tutorial.paddingBottom}'
+                                })"
+                            >
+                                ${buttonText}
+                            </button>
+                        </div>
+                    `;
+                    container.appendChild(tutorialCard);
+                });
+            } catch (error) {
+                console.error('Error loading tutorials:', error);
+                document.getElementById('tutorials-container').innerHTML = 
+                    '<p>Error loading tutorials. Please make sure data/tutorials.' + currentLanguage + '.json exists.</p>';
+            }
+        }
+
+        // Load FAQs from JSON file
+        async function loadFAQs() {
+            try {
+                const response = await fetch(`data/faqs.${currentLanguage}.json`);
+                const faqs = await response.json();
+                const container = document.getElementById('faq-container');
+                container.innerHTML = ''; // Clear existing content
+                
+                faqs.forEach(faq => {
+                    const faqItem = `
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <span>${faq.question}</span>
+                                <span class="faq-icon">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                ${faq.answer}
+                            </div>
+                        </div>
+                    `;
+                    container.innerHTML += faqItem;
+                });
+            } catch (error) {
+                console.error('Error loading FAQs:', error);
+                document.getElementById('faq-container').innerHTML = 
+                    '<p>Error loading FAQs. Please make sure data/faqs.' + currentLanguage + '.json exists.</p>';
+            }
+        }
+
+        // Toggle FAQ accordion
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const icon = element.querySelector('.faq-icon');
+            const isActive = answer.classList.contains('active');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-answer').forEach(ans => {
+                ans.classList.remove('active');
+            });
+            document.querySelectorAll('.faq-icon').forEach(ic => {
+                ic.classList.remove('active');
+            });
+            
+            // Toggle current FAQ
+            if (!isActive) {
+                answer.classList.add('active');
+                icon.classList.add('active');
+            }
+        }
+
+        // Load content when page loads
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadTranslations();
+            initLanguage();
+            updatePageText(currentLanguage);
+            loadTutorials();
+            loadFAQs();
+        });
+    </script>
+</body>
+</html>
+

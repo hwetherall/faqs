@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "number": "01",
+    "title": "Регистрация",
+    "description": "Начните работу с INNOVERA, создав свою учетную запись. Это руководство проведет вас через процесс регистрации и первоначальной настройки аккаунта.",
+    "demoUrl": "https://app.storylane.io/demo/l22el2gzqdnf?embed=popup",
+    "width": 1904,
+    "height": 903,
+    "paddingBottom": "calc(47.43% + 25px)"
+  },
+  {
+    "id": 2,
+    "number": "02",
+    "title": "Добавление пользователя",
+    "description": "Узнайте, как добавлять новых пользователей на платформу INNOVERA. Это руководство проведет вас через процесс создания пользователя и управления уровнями доступа.",
+    "demoUrl": "https://app.storylane.io/demo/i4prul7ahqqm?embed=popup",
+    "width": 2560,
+    "height": 1214,
+    "paddingBottom": "calc(47.42% + 25px)"
+  },
+  {
+    "id": 3,
+    "number": "03",
+    "title": "Создание нового проекта",
+    "description": "Узнайте, как настроить новый проект с нуля. Научитесь настраивать параметры проекта и определять проектные параметры.",
+    "demoUrl": "https://app.storylane.io/demo/8dxptupg5nku?embed=popup",
+    "width": 2560,
+    "height": 1214,
+    "paddingBottom": "calc(47.42% + 25px)"
+  },
+  {
+    "id": 4,
+    "number": "04",
+    "title": "Генерация главы",
+    "description": "Освойте процесс генерации глав. Это руководство покажет вам, как создавать подробные главы с помощью AI-анализа INNOVERA.",
+    "demoUrl": "https://app.storylane.io/demo/nksynfvpt3rb?embed=popup",
+    "width": 1904,
+    "height": 903,
+    "paddingBottom": "calc(47.43% + 25px)"
+  },
+  {
+    "id": 5,
+    "number": "05",
+    "title": "Использование чата",
+    "description": "Узнайте, как эффективно использовать интерфейс чата для взаимодействия с AI, задавания вопросов и уточнения результатов анализа.",
+    "demoUrl": "https://app.storylane.io/demo/lz7wsz2xntau?embed=popup",
+    "width": 2560,
+    "height": 1215,
+    "paddingBottom": "calc(47.46% + 25px)"
+  },
+  {
+    "id": 6,
+    "number": "06",
+    "title": "Расширенные функции",
+    "description": "Изучите расширенные функции и лучшие практики для максимальной продуктивности и полного использования возможностей платформы INNOVERA.",
+    "demoUrl": "https://app.storylane.io/demo/gfrxdeekxruw?embed=popup",
+    "width": 2560,
+    "height": 1215,
+    "paddingBottom": "calc(47.46% + 25px)"
+  }
+]
+

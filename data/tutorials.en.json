@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "number": "01",
+    "title": "Signing Up",
+    "description": "Get started with INNOVERA by creating your account. This tutorial walks you through the registration process and initial account setup.",
+    "demoUrl": "https://app.storylane.io/demo/l22el2gzqdnf?embed=popup",
+    "width": 1904,
+    "height": 903,
+    "paddingBottom": "calc(47.43% + 25px)"
+  },
+  {
+    "id": 2,
+    "number": "02",
+    "title": "Add User",
+    "description": "Learn how to add new users to your INNOVERA platform. This tutorial walks you through user creation and managing access levels.",
+    "demoUrl": "https://app.storylane.io/demo/i4prul7ahqqm?embed=popup",
+    "width": 2560,
+    "height": 1214,
+    "paddingBottom": "calc(47.42% + 25px)"
+  },
+  {
+    "id": 3,
+    "number": "03",
+    "title": "Create New Project",
+    "description": "Discover how to set up a new project from scratch. Learn to configure project settings and define your project parameters.",
+    "demoUrl": "https://app.storylane.io/demo/8dxptupg5nku?embed=popup",
+    "width": 2560,
+    "height": 1214,
+    "paddingBottom": "calc(47.42% + 25px)"
+  },
+  {
+    "id": 4,
+    "number": "04",
+    "title": "Generate Chapter",
+    "description": "Master the chapter generation process. This tutorial shows you how to create comprehensive chapters using INNOVERA's AI-powered analysis.",
+    "demoUrl": "https://app.storylane.io/demo/nksynfvpt3rb?embed=popup",
+    "width": 1904,
+    "height": 903,
+    "paddingBottom": "calc(47.43% + 25px)"
+  },
+  {
+    "id": 5,
+    "number": "05",
+    "title": "Using the Chat",
+    "description": "Learn how to effectively use the chat interface to interact with the AI, ask questions, and refine your analysis results.",
+    "demoUrl": "https://app.storylane.io/demo/lz7wsz2xntau?embed=popup",
+    "width": 2560,
+    "height": 1215,
+    "paddingBottom": "calc(47.46% + 25px)"
+  },
+  {
+    "id": 6,
+    "number": "06",
+    "title": "Advanced Features",
+    "description": "Explore advanced features and best practices to maximize your productivity and get the most out of the INNOVERA platform.",
+    "demoUrl": "https://app.storylane.io/demo/gfrxdeekxruw?embed=popup",
+    "width": 2560,
+    "height": 1215,
+    "paddingBottom": "calc(47.46% + 25px)"
+  }
+]
+

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "number": "01",
+    "title": "サインアップ（登録）",
+    "description": "アカウントを作成してInnoveraを始めましょう。このチュートリアルでは、登録手順と初期設定の流れを説明します。",
+    "demoUrl": "https://app.storylane.io/demo/ihfzcnago7c3?embed=popup",
+    "width": 1904,
+    "height": 903,
+    "paddingBottom": "calc(47.43% + 25px)"
+  },
+  {
+    "id": 2,
+    "number": "02",
+    "title": "ユーザーの追加",
+    "description": "INNOVERAプラットフォームに新しいユーザーを追加する方法を学びます。ユーザー作成からアクセス権限の管理までを説明します。",
+    "demoUrl": "https://app.storylane.io/demo/xepd1xpbtj7e?embed=popup",
+    "width": 2560,
+    "height": 1214,
+    "paddingBottom": "calc(47.42% + 25px)"
+  },
+  {
+    "id": 3,
+    "number": "03",
+    "title": "新規プロジェクトの作成",
+    "description": "新しいプロジェクトをゼロから立ち上げる方法を学びます。プロジェクト設定やパラメータの定義方法も解説します。",
+    "demoUrl": "https://app.storylane.io/demo/thlsdpceb2ul?embed=popup",
+    "width": 2560,
+    "height": 1214,
+    "paddingBottom": "calc(47.42% + 25px)"
+  },
+  {
+    "id": 4,
+    "number": "04",
+    "title": "チャプター（章）の生成",
+    "description": "チャプター生成のプロセスを習得しましょう。このチュートリアルでは、INNOVERAのAI分析機能を使って抜け漏れなく包括的なチャプターを作成する方法を紹介します。",
+    "demoUrl": "https://app.storylane.io/demo/vwblhxyt9qo2?embed=popup",
+    "width": 1904,
+    "height": 903,
+    "paddingBottom": "calc(47.43% + 25px)"
+  },
+  {
+    "id": 5,
+    "number": "05",
+    "title": "チャットの活用",
+    "description": "AIとの対話、質問の仕方、分析結果のブラッシュアップなど、チャットインターフェースの効果的な活用方法を学びます。",
+    "demoUrl": "https://app.storylane.io/demo/gywz6eq5yiy3?embed=popup",
+    "width": 2560,
+    "height": 1215,
+    "paddingBottom": "calc(47.46% + 25px)"
+  },
+  {
+    "id": 6,
+    "number": "06",
+    "title": "高度な機能",
+    "description": "生産性を最大化し、INNOVERAを最大限に活用するための高度な機能とベストプラクティスを紹介します。",
+    "demoUrl": "https://app.storylane.io/demo/cpebno6brdcj?embed=popup",
+    "width": 2560,
+    "height": 1215,
+    "paddingBottom": "calc(47.46% + 25px)"
+  }
+]

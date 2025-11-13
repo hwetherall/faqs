@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "question": "What is the Innovera platform?",
+    "answer": "Innovera is an AI-powered strategic analysis platform. It ingests your internal project documents, client questions, and external market data to automatically generate comprehensive investment memos, helping you make faster, more data-driven decisions on corporate innovation projects."
+  },
+  {
+    "id": 2,
+    "question": "Who is Innovera for?",
+    "answer": "Innovera is designed for corporate innovation teams, strategy leaders, corporate development (M&A) teams, and business unit executives who are responsible for evaluating and deciding on new strategic initiatives, market entries, and potential acquisitions."
+  },
+  {
+    "id": 3,
+    "question": "What core problem does Innovera solve?",
+    "answer": "Innovera solves the problem of slow, inconsistent, and resource-intensive strategic analysis. It dramatically accelerates the process of creating a data-driven investment case for an innovation project, reducing the time from idea to decision from months to days and ensuring a consistently high standard of analysis."
+  },
+  {
+    "id": 4,
+    "question": "How is this different from using a consultant?",
+    "answer": "While consultants are valuable, Innovera provides on-demand, repeatable, and scalable analysis at a fraction of the cost and time. It empowers your internal teams to conduct the initial deep-dive analysis themselves, allowing you to use expensive consultants for higher-level strategic advice rather than foundational research and report writing."
+  },
+  {
+    "id": 7,
+    "question": "How does the AI handle sources and citations?",
+    "answer": "Credibility is key. The AI is designed to synthesize information from the sources you provide (internal documents) and its own web research. Every key assertion in the report is backed by a citation, allowing you to trace any claim back to its original source for verification."
+  },
+  {
+    "id": 8,
+    "question": "What information do I need to provide to start a project?",
+    "answer": "To get the best results, you should provide three things: 1) A clear Project Description explaining the core idea and strategic context, 2) Your key strategic 'Client Questions' that you need answered, and 3) Any relevant internal documents you have (e.g., presentations, market research, preliminary plans)."
+  },
+  {
+    "id": 9,
+    "question": "How important are the 'Client Questions' I provide?",
+    "answer": "They are the single most important input. The 'Client Questions' act as the central guide for the AI's analysis. Well-defined, strategically relevant questions will result in a sharp, focused, and highly actionable report. Vague questions will result in more generic analysis."
+  },
+  {
+    "id": 10,
+    "question": "How does the platform use my internal documents? Is my data secure?",
+    "answer": "Your internal documents are the primary source of truth for the AI. It uses them to understand your project's context, your team's current thinking, and any proprietary data you have. All documents are processed in a secure, private environment and are not used for any purpose other than generating your report."
+  },
+  {
+    "id": 11,
+    "question": "How long does it take to get a report back?",
+    "answer": "While the exact time can vary based on complexity, the goal is to deliver a comprehensive, first-draft investment memo within minutes."
+  },
+  {
+    "id": 12,
+    "question": "What are the 'Build', 'Buy', and 'Borrow' templates?",
+    "answer": "These are three distinct, purpose-built templates designed to analyze a market entry opportunity through three different strategic lenses. They are the core of Innovera's strategic analysis capability."
+  },
+  {
+    "id": 13,
+    "question": "Why are Build, Buy, and Borrow separate reports?",
+    "answer": "Each strategic path requires a fundamentally different analytical framework. A 'Build' case is a project plan, a 'Buy' case is an M&A due diligence framework, and a 'Borrow' case is a partnership evaluation. Separate reports ensure the analysis for each scenario is deep, focused, and uses the correct strategic tools."
+  },
+  {
+    "id": 14,
+    "question": "When should I use the 'Build' template?",
+    "answer": "Use the 'Build' template when you need to answer: 'What would it take to develop this capability internally?' The output is a comprehensive feasibility study and a detailed project blueprint, including a roadmap, resource plan, and a clear-eyed view of the execution risks."
+  },
+  {
+    "id": 15,
+    "question": "When should I use the 'Buy' template?",
+    "answer": "Use the 'Buy' template when you need to answer: 'Is an acquisition the right way to enter this market, and if so, who should we buy?' The output is an M&A thesis, a due diligence framework, and a prioritized list of potential acquisition targets with a final recommendation."
+  },
+  {
+    "id": 16,
+    "question": "When should I use the 'Borrow' (Partner) template?",
+    "answer": "Use the 'Borrow' template when you need to answer: 'What is the fastest, most capital-efficient way to enter this market through a partnership?' The output is an analysis of different partnership models (e.g., OEM, Reselling) and a recommended list of potential partners to approach."
+  },
+  {
+    "id": 17,
+    "question": "Can I run all three scenarios for the same project?",
+    "answer": "Yes, and that is the recommended approach for any major strategic decision. By running all three reports, you can lay the 'Build', 'Buy', and 'Borrow' analyses side-by-side, allowing your leadership team to make a truly informed, comparative decision on the optimal path forward."
+  }
+]
+

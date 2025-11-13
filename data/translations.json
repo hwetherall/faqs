@@ -1,0 +1,63 @@
+{
+  "en": {
+    "hero": {
+      "title": "What if...",
+      "subtitle": "your team had the right tools and capabilities to ",
+      "accent": "get started quickly?"
+    },
+    "tutorials": {
+      "label": "Getting Started",
+      "title": "Interactive Tutorials",
+      "description": "Explore our interactive tutorials to get hands-on experience with the platform. Follow along step-by-step or jump to the topics most relevant to your needs.",
+      "buttonText": "Launch Tutorial"
+    },
+    "faq": {
+      "label": "Support",
+      "title": "Frequently Asked Questions"
+    },
+    "footer": {
+      "copyright": "© 2024 INNOVERA. All rights reserved."
+    }
+  },
+  "ja": {
+    "hero": {
+      "title": "もしも...",
+      "subtitle": "あなたのチームが適切なツールと能力を持っていたら",
+      "accent": "すぐに始められますか？"
+    },
+    "tutorials": {
+      "label": "はじめに",
+      "title": "インタラクティブチュートリアル",
+      "description": "インタラクティブなチュートリアルを探索して、プラットフォームの実践的な経験を積みましょう。ステップバイステップで進むか、最も関連性の高いトピックにジャンプしてください。",
+      "buttonText": "チュートリアルを起動"
+    },
+    "faq": {
+      "label": "サポート",
+      "title": "よくある質問"
+    },
+    "footer": {
+      "copyright": "© 2024 INNOVERA. All rights reserved."
+    }
+  },
+  "ru": {
+    "hero": {
+      "title": "Что если...",
+      "subtitle": "ваша команда имела правильные инструменты и возможности, чтобы ",
+      "accent": "быстро начать работу?"
+    },
+    "tutorials": {
+      "label": "Начало работы",
+      "title": "Интерактивные руководства",
+      "description": "Изучите наши интерактивные руководства, чтобы получить практический опыт работы с платформой. Следуйте пошаговым инструкциям или переходите к наиболее актуальным для вас темам.",
+      "buttonText": "Запустить руководство"
+    },
+    "faq": {
+      "label": "Поддержка",
+      "title": "Часто задаваемые вопросы"
+    },
+    "footer": {
+      "copyright": "© 2024 INNOVERA. Все права защищены."
+    }
+  }
+}
+
